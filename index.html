@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DN Massoterapia | Dafini Nascimento — Salvador, BA</title>
+  <link rel="icon" type="image/png" href="logo-dn.png" />
+  <style>
+    :root { --bg:#f8f3ed; --surface:#fff; --tint:#f1e6da; --text:#3d1e1d; --muted:#6b4e4c; --accent:#6e2625; --dark:#521a19; --border:#e5d7c8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    a { color:inherit; text-decoration:none; }
+    img { width:100%; height:auto; display:block; }
+    header { background:var(--surface); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:10; }
+    .container { max-width:1060px; margin:0 auto; padding:0 20px; }
+    .nav { display:flex; justify-content:space-between; align-items:center; min-height:76px; padding:8px 0; gap:16px; flex-wrap:wrap; }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:700; font-size:1.15rem; color:var(--accent); }
+    .brand img { height:52px; width:auto; border-radius:6px; }
+    .nav-links { display:flex; align-items:center; gap:20px; font-size:0.95rem; flex-wrap:wrap; }
+    .btn { display:inline-block; background:var(--accent); color:#fff; padding:12px 22px; border-radius:6px; font-weight:600; font-size:0.95rem; }
+    .btn:hover { background:var(--dark); }
+    .btn-outline { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+    section { padding:54px 0; border-bottom:1px solid var(--border); }
+    .hero-grid, .two-col { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:36px; align-items:center; }
+    .tag { display:inline-block; background:var(--tint); color:var(--accent); font-size:0.82rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; padding:6px 12px; border-radius:999px; margin-bottom:14px; }
+    h1 { font-size:clamp(1.9rem,3.8vw,2.7rem); line-height:1.2; margin-bottom:16px; }
+    h2 { font-size:1.6rem; margin-bottom:8px; }
+    h3 { margin-bottom:8px; font-size:1.1rem; }
+    .sub { color:var(--muted); margin-bottom:24px; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; }
+    .frame { border-radius:14px; overflow:hidden; border:1px solid var(--border); background:var(--surface); box-shadow:0 10px 26px rgba(61,30,29,.08); max-width:440px; margin:0 auto; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:22px; }
+    .card p { color:var(--muted); font-size:0.95rem; margin-bottom:12px; }
+    .rate { font-weight:700; color:var(--accent); font-size:0.95rem; }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,440px)); justify-content:center; gap:24px; }
+    .g-card { background:var(--surface); border:1px solid var(--border); border-radius:12px; overflow:hidden; }
+    .caption { padding:16px 18px; font-size:0.94rem; color:var(--muted); }
+    .map-box { margin-top:28px; border-radius:12px; overflow:hidden; border:1px solid var(--border); background:var(--surface); box-shadow:0 6px 18px rgba(61,30,29,.06); }
+    .map-box iframe { width:100%; height:340px; border:0; display:block; }
+    ul { padding-left:18px; color:var(--muted); }
+    li { margin-bottom:8px; }
+    .link { color:var(--accent); font-weight:600; text-decoration:underline; }
+    footer { padding:36px 0; color:var(--muted); font-size:0.9rem; }
+    .f-inner { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#"><img src="logo-dn.png" alt="Logo DN Massoterapia" /><span>DN Massoterapia</span></a>
+      <nav class="nav-links">
+        <a href="#servicos">Serviços e Valores</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#galeria">Espaço e Cuidado</a>
+        <a href="#localizacao">Localização</a>
+        <a class="btn" href="https://wa.me/5571993530503" target="_blank" rel="noreferrer noopener">Agendar no WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container hero-grid">
+        <div>
+          <span class="tag">Massoterapia &bull; Reiki &bull; Tarô Terapêutico</span>
+          <h1>Muito mais do que 60 minutos de massagem em Salvador</h1>
+          <p class="sub">Atendimento acolhedor com <strong>Dafini Nascimento</strong> no Dois de Julho. Um momento de pausa, presença e alívio real das tensões físicas e emocionais.</p>
+          <div class="actions">
+            <a class="btn" href="https://wa.me/5571993530503" target="_blank" rel="noreferrer noopener">Agendar Sessão</a>
+            <a class="btn btn-outline" href="#servicos">Ver Serviços e Valores</a>
+          </div>
+        </div>
+        <div class="frame"><img src="foto-massagem.jpg" alt="Dafini Nascimento realizando massoterapia" /></div>
+      </div>
+    </section>
+
+    <section id="servicos">
+      <div class="container">
+        <h2>Serviços e Valores</h2>
+        <p class="sub">Sessões individualizadas para promover autocuidado, equilíbrio e bem-estar.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Massagem Terapêutica e Profunda</h3>
+            <p>Trabalho focado para liberar tensões musculares persistentes, melhorar a mobilidade e aliviar sobrecargas do dia a dia.</p>
+            <div class="rate">60 min — R$ 90 &bull; 90 min — R$ 130</div>
+          </div>
+          <div class="card">
+            <h3>Relaxamento e Alívio do Estresse</h3>
+            <p>Técnicas suaves e contínuas para acalmar o sistema nervoso, reduzir a rigidez corporal e promover bem-estar.</p>
+            <div class="rate">60 min — R$ 90 &bull; 75 min — R$ 110</div>
+          </div>
+          <div class="card">
+            <h3>Reiki e Tarô Terapêutico</h3>
+            <p>Práticas integrativas de acolhimento energético, presença e clareza emocional para complementar seu cuidado.</p>
+            <div class="rate">Consulte valores e horários no WhatsApp</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <div class="container two-col">
+        <div class="frame"><img src="foto-sobre.jpg" alt="Dafini Nascimento — DN Massoterapia" /></div>
+        <div>
+          <h2>Sobre Dafini Nascimento</h2>
+          <p class="sub">Autocuidado, presença e equilíbrio na vida real.</p>
+          <p class="sub">Olá, sou <strong>Dafini Nascimento</strong>, idealizadora da <strong>DN Massoterapia</strong>. Acredito que descansar também é produtivo e que cada sessão deve ser um espaço seguro para você desacelerar sem precisar resolver nada.</p>
+          <p class="sub">Atendo presencialmente no bairro Dois de Julho, em Salvador, unindo técnicas manuais de massoterapia a práticas integrativas como Reiki e Tarô Terapêutico.</p>
+          <div class="card">
+            <h3>Políticas de Atendimento</h3>
+            <ul>
+              <li><strong>Reagendamento:</strong> Avise com pelo menos 24 horas de antecedência.</li>
+              <li><strong>Chegada:</strong> Chegue 5 a 10 minutos antes na primeira sessão.</li>
+              <li><strong>Privacidade:</strong> Seus dados e atendimentos são estritamente confidenciais.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria">
+      <div class="container">
+        <h2>Pausa, Presença e Acolhimento</h2>
+        <p class="sub">Cuidado pensado para cada fase da sua rotina.</p>
+        <div class="gallery">
+          <div class="g-card">
+            <img src="foto-descanso.jpg" alt="50 minutos só para você — autocuidado e descanso" />
+            <div class="caption"><strong>Um tempo só para você:</strong> desconecte das tarefas e permita que seu corpo descanse por inteiro.</div>
+          </div>
+          <div class="g-card">
+            <img src="foto-reiki.jpg" alt="Reiki para idosos — cuidado não tem idade" />
+            <div class="caption"><strong>Cuidado em todas as idades:</strong> acolhimento e Reiki também voltados ao bem-estar de pessoas idosas.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="localizacao">
+      <div class="container">
+        <div class="two-col">
+          <div>
+            <h2>Localização e Contato</h2>
+            <p class="sub">Atendimento com hora marcada no centro de Salvador.</p>
+            <p style="color:var(--muted);margin-bottom:8px;"><strong>Endereço:</strong> Av. Sete de Setembro, 880, Edifício Poty, Sala 203 — Dois de Julho, Salvador, Bahia</p>
+            <p style="color:var(--muted);margin-bottom:8px;"><strong>Telefone / WhatsApp:</strong> <a class="link" href="https://wa.me/5571993530503" target="_blank" rel="noreferrer noopener">(71) 99353-0503</a></p>
+            <p style="color:var(--muted);margin-bottom:16px;"><strong>Instagram:</strong> <a class="link" href="https://instagram.com/dafini.nascimento" target="_blank" rel="noreferrer noopener">@dafini.nascimento</a></p>
+            <a class="btn btn-outline" href="https://maps.google.com/?q=Av.+Sete+de+Setembro,+880,+Dois+de+Julho,+Salvador,+BA" target="_blank" rel="noreferrer noopener">Abrir no Google Maps</a>
+          </div>
+          <div class="card">
+            <h3>Horário de Atendimento</h3>
+            <ul>
+              <li><strong>Segunda a Sexta:</strong> 09:00 – 18:00</li>
+              <li><strong>Sábado:</strong> 09:00 – 15:00</li>
+              <li><strong>Domingo:</strong> Fechado</li>
+            </ul>
+          </div>
+        </div>
+        <div class="map-box">
+          <iframe
+            title="Mapa DN Massoterapia — Av. Sete de Setembro, 880, Dois de Julho, Salvador"
+            src="https://maps.google.com/maps?q=Av.%20Sete%20de%20Setembro,%20880,%20Dois%20de%20Julho,%20Salvador,%20BA&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container f-inner">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <img src="logo-dn.png" alt="Logo DN Massoterapia" style="height:40px;width:auto;" />
+        <span>&copy; <span id="year"></span> DN Massoterapia — Dafini Nascimento. Todos os direitos reservados.</span>
+      </div>
+      <a class="link" href="https://instagram.com/dafini.nascimento" target="_blank" rel="noreferrer noopener">@dafini.nascimento</a>
+    </div>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
