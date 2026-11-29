@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DN Massoterapia | Dáfini Nascimento — Massoterapia e Reiki em Salvador, BA</title>
+  <meta name="description" content="Massoterapia, Reiki e Tarô Terapêutico com Dáfini Nascimento no Dois de Julho, Salvador – BA. Massagem terapêutica e relaxante, drenagem linfática na gestação, massoterapia para eventos e Reiki gratuito à distância para pessoas idosas. Agende pelo WhatsApp." />
+  <meta property="og:title" content="DN Massoterapia — Dáfini Nascimento" />
+  <meta property="og:description" content="Muito mais do que 60 minutos de massagem. Massoterapia, Reiki e Tarô Terapêutico em Salvador – BA." />
+  <meta property="og:image" content="img/sobre.jpg" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta name="theme-color" content="#6e2625" />
+  <link rel="icon" type="image/png" href="img/logo-mark.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthAndBeautyBusiness",
+    "name": "DN Massoterapia — Dáfini Nascimento",
+    "image": "img/sobre.jpg",
+    "telephone": "+55 71 99353-0503",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Sete de Setembro, 880, Edifício Poty, Sala 203",
+      "addressLocality": "Salvador",
+      "addressRegion": "BA",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "15:00" }
+    ],
+    "sameAs": ["https://instagram.com/dafini.nascimento"]
+  }
+  </script>
+
+  <style>
+    :root {
+      --cream: #f7efe6;
+      --paper: #fcf8f3;
+      --blush: #efdcd5;
+      --blush-2: #e6cbc2;
+      --wine: #6e2625;
+      --wine-deep: #4a1615;
+      --gold: #b58b57;
+      --sage: #6d6e57;
+      --text: #3a1f1e;
+      --muted: #6f5552;
+      --line: #e7d6c8;
+      --shadow: 0 24px 60px -24px rgba(74, 22, 21, .28);
+      --radius: 18px;
+      --serif: "Playfair Display", Georgia, "Times New Roman", serif;
+      --script: "Great Vibes", "Brush Script MT", cursive;
+      --sans: "Jost", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body { font-family: var(--sans); font-weight: 400; background: var(--cream); color: var(--text); line-height: 1.7; font-size: 1.0625rem; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    .container { width: min(1160px, 100% - 40px); margin-inline: auto; }
+
+    /* ---------- Tipografia ---------- */
+    h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.14; color: var(--wine); letter-spacing: -.01em; }
+    h1 { font-size: clamp(2.4rem, 5.2vw, 4rem); }
+    h2 { font-size: clamp(1.9rem, 3.8vw, 2.8rem); }
+    h3 { font-size: 1.35rem; }
+    .script { font-family: var(--script); font-weight: 400; color: var(--wine); letter-spacing: 0; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: .78rem; font-weight: 500; letter-spacing: .24em; text-transform: uppercase; color: var(--wine); margin-bottom: 20px; }
+    .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--gold); }
+    .lead { font-size: 1.15rem; color: var(--muted); font-weight: 300; max-width: 56ch; }
+    .section-head { text-align: center; max-width: 720px; margin: 0 auto 56px; }
+    .section-head .eyebrow::after { content: ""; width: 28px; height: 1px; background: var(--gold); }
+    .section-head .lead { margin: 16px auto 0; }
+    .highlight { background: linear-gradient(transparent 58%, var(--blush-2) 58%, var(--blush-2) 92%, transparent 92%); padding: 0 .08em; }
+
+    /* ---------- Botões ---------- */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-family: var(--sans); font-weight: 500; font-size: .98rem; letter-spacing: .02em; padding: 15px 28px; border-radius: 999px; border: 1px solid transparent; transition: transform .2s ease, background .2s ease, color .2s ease, box-shadow .2s ease; cursor: pointer; }
+    .btn svg { width: 18px; height: 18px; flex: none; }
+    .btn-primary { background: var(--wine); color: #fff; box-shadow: 0 12px 26px -12px rgba(110, 38, 37, .7); }
+    .btn-primary:hover { background: var(--wine-deep); transform: translateY(-2px); }
+    .btn-ghost { border-color: rgba(110, 38, 37, .35); color: var(--wine); }
+    .btn-ghost:hover { background: var(--wine); color: #fff; }
+    .btn-light { background: #fff; color: var(--wine); }
+    .btn-light:hover { background: var(--blush); transform: translateY(-2px); }
+    .btn-sage { background: var(--sage); color: #fff; }
+    .btn-sage:hover { background: #57583f; transform: translateY(-2px); }
+    .actions { display: flex; flex-wrap: wrap; gap: 14px; }
+
+    /* ---------- Header ---------- */
+    header { position: sticky; top: 0; z-index: 50; background: rgba(247, 239, 230, .86); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid transparent; transition: border-color .3s, box-shadow .3s; }
+    header.scrolled { border-color: var(--line); box-shadow: 0 8px 24px -18px rgba(74, 22, 21, .4); }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand img { height: 44px; width: auto; mix-blend-mode: multiply; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; gap: 3px; }
+    .brand-text strong { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; color: var(--wine); letter-spacing: .04em; }
+    .brand-text span { font-size: .66rem; letter-spacing: .28em; text-transform: uppercase; color: var(--muted); }
+    .nav-links { display: flex; align-items: center; gap: 30px; font-size: .95rem; }
+    .nav-links a:not(.btn) { position: relative; color: var(--text); }
+    .nav-links a:not(.btn)::after { content: ""; position: absolute; left: 0; bottom: -4px; width: 0; height: 1px; background: var(--wine); transition: width .25s; }
+    .nav-links a:not(.btn):hover::after { width: 100%; }
+    .nav-links .btn { padding: 11px 22px; font-size: .9rem; }
+    .menu-toggle { display: none; background: none; border: 0; width: 44px; height: 44px; cursor: pointer; color: var(--wine); }
+    .menu-toggle svg { width: 26px; height: 26px; }
+
+    /* ---------- Hero ---------- */
+    .hero { position: relative; padding: 72px 0 96px; overflow: hidden; }
+    .hero::before { content: ""; position: absolute; width: 620px; height: 620px; right: -160px; top: -120px; background: radial-gradient(circle, var(--blush) 0%, rgba(239, 220, 213, 0) 70%); z-index: -1; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 64px; align-items: center; }
+    .hero h1 .script { display: block; font-size: 1.12em; line-height: .9; margin: .06em 0 .02em; }
+    .hero .lead { margin: 26px 0 34px; }
+    .trust { display: flex; flex-wrap: wrap; gap: 26px; margin-top: 44px; padding-top: 28px; border-top: 1px solid var(--line); }
+    .trust div { display: flex; align-items: center; gap: 10px; font-size: .92rem; color: var(--muted); }
+    .trust svg { width: 20px; height: 20px; color: var(--gold); flex: none; }
+    .hero-visual { position: relative; justify-self: center; width: min(430px, 100%); }
+    .arch { border-radius: 240px 240px var(--radius) var(--radius); overflow: hidden; box-shadow: var(--shadow); aspect-ratio: 470 / 640; background: var(--blush); }
+    .arch img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+    .hero-visual::before { content: ""; position: absolute; inset: 22px -22px -22px 22px; border: 1px solid var(--gold); border-radius: 240px 240px var(--radius) var(--radius); z-index: -1; }
+    .float-card { position: absolute; left: -52px; bottom: 48px; background: var(--paper); border-radius: 16px; padding: 16px 22px; box-shadow: var(--shadow); max-width: 240px; }
+    .float-card .script { font-size: 1.9rem; line-height: 1; display: block; }
+    .float-card small { display: block; font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+    .sparkle { position: absolute; color: var(--gold); }
+    .sparkle.s1 { top: 18px; right: -18px; width: 34px; }
+    .sparkle.s2 { top: 70px; right: 24px; width: 18px; }
+
+    /* ---------- Faixa de valores ---------- */
+    .ribbon { background: var(--wine); color: #f6e7dd; padding: 22px 0; overflow: hidden; }
+    .ribbon-track { display: flex; width: max-content; animation: marquee 32s linear infinite; }
+    .ribbon-track span { font-family: var(--serif); font-style: italic; font-size: 1.3rem; padding: 0 28px; white-space: nowrap; display: inline-flex; align-items: center; gap: 56px; }
+    .ribbon-track span::after { content: "✦"; font-style: normal; font-size: .8rem; color: var(--gold); }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+
+    section.block { padding: 112px 0; }
+
+    /* ---------- O que você recebe ---------- */
+    .benefits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .benefit { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 34px 30px; transition: transform .25s, box-shadow .25s; }
+    .benefit:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .benefit .num { font-family: var(--serif); font-style: italic; font-size: 1.1rem; color: var(--gold); display: block; margin-bottom: 14px; }
+    .benefit h3 { font-size: 1.25rem; margin-bottom: 10px; }
+    .benefit p { color: var(--muted); font-size: .98rem; font-weight: 300; }
+
+    /* ---------- Serviços ---------- */
+    .services { background: var(--paper); }
+    .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: stretch; }
+    .service { position: relative; display: flex; flex-direction: column; background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius); padding: 40px 32px 32px; }
+    .service.featured { background: var(--wine); border-color: var(--wine); color: #f6e7dd; box-shadow: var(--shadow); }
+    .service.featured h3, .service.featured .price-row strong { color: #fff; }
+    .service.featured p, .service.featured li { color: #ecd8cf; }
+    .service.featured .price-row { border-color: rgba(255, 255, 255, .18); }
+    .service.featured .price-row span { color: #ecd8cf; }
+    .badge { position: absolute; top: -13px; left: 32px; background: var(--gold); color: #fff; font-size: .7rem; letter-spacing: .18em; text-transform: uppercase; padding: 6px 14px; border-radius: 999px; font-weight: 500; }
+    .service-icon { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; background: var(--blush); color: var(--wine); margin-bottom: 22px; }
+    .service.featured .service-icon { background: rgba(255, 255, 255, .12); color: #fff; }
+    .service-icon svg { width: 26px; height: 26px; }
+    .service h3 { margin-bottom: 12px; }
+    .service > p { color: var(--muted); font-weight: 300; font-size: .98rem; margin-bottom: 18px; }
+    .service ul { list-style: none; margin-bottom: 26px; }
+    .service li { position: relative; padding-left: 22px; font-size: .94rem; color: var(--muted); margin-bottom: 7px; }
+    .service li::before { content: ""; position: absolute; left: 2px; top: .7em; width: 8px; height: 1px; background: var(--gold); }
+    .prices { margin-top: auto; margin-bottom: 26px; }
+    .price-row { display: flex; justify-content: space-between; align-items: baseline; padding: 12px 0; border-top: 1px dashed var(--line); }
+    .price-row:last-child { border-bottom: 1px dashed var(--line); }
+    .price-row span { font-size: .94rem; color: var(--muted); }
+    .price-row strong { font-family: var(--serif); font-size: 1.45rem; font-weight: 500; color: var(--wine); }
+    .price-row strong.small { font-family: var(--sans); font-size: .95rem; font-weight: 500; }
+    .service .btn { width: 100%; }
+    .note { text-align: center; color: var(--muted); font-size: .92rem; margin-top: 34px; }
+
+    /* ---------- Cuidados especiais ---------- */
+    .special-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin: 96px 0 32px; flex-wrap: wrap; }
+    .special-head h3 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+    .special-head p { color: var(--muted); font-weight: 300; max-width: 46ch; }
+    .special-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+    .special { display: flex; flex-direction: column; background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; transition: transform .25s, box-shadow .25s; }
+    .special:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .special-img { aspect-ratio: 4 / 5; overflow: hidden; background: var(--blush); }
+    .special-img img { width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform .6s ease; }
+    .special:hover .special-img img { transform: scale(1.04); }
+    .special-body { padding: 24px 24px 26px; display: flex; flex-direction: column; flex: 1; }
+    .special-body .kicker { font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 8px; }
+    .special-body h4 { font-family: var(--serif); font-size: 1.3rem; font-weight: 500; color: var(--wine); line-height: 1.2; margin-bottom: 10px; }
+    .special-body p { color: var(--muted); font-weight: 300; font-size: .95rem; margin-bottom: 18px; }
+    .special-body a { margin-top: auto; display: inline-flex; align-items: center; gap: 8px; color: var(--wine); font-weight: 500; font-size: .92rem; }
+    .special-body a svg { width: 16px; height: 16px; transition: transform .2s; }
+    .special-body a:hover svg { transform: translateX(4px); }
+
+    /* ---------- A massoterapia pode me ajudar ---------- */
+    .help .split { grid-template-columns: .9fr 1.1fr; }
+    .help-photo { aspect-ratio: 559 / 760; max-width: 480px; width: 100%; justify-self: center; }
+    .help-photo img { object-position: center top; }
+    .help-photo figcaption { position: absolute; left: 18px; right: 18px; bottom: 18px; background: rgba(252, 248, 243, .94); border-radius: 12px; padding: 12px 16px; font-size: .86rem; color: var(--muted); }
+    .help-photo figcaption strong { color: var(--wine); font-weight: 500; }
+    .help h2 { margin-bottom: 16px; }
+    .help .lead { margin-bottom: 30px; }
+    .conditions { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 26px; }
+    .condition { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; font-size: .96rem; }
+    .condition svg { width: 20px; height: 20px; color: var(--gold); flex: none; }
+    .disclaimer { font-size: .85rem; color: var(--muted); font-style: italic; margin-bottom: 28px; }
+
+    /* ---------- FAQ ---------- */
+    .faq { background: #f2e4db; }
+    .faq .split { grid-template-columns: .85fr 1.15fr; align-items: start; }
+    .faq-photo { aspect-ratio: 600 / 760; position: sticky; top: 110px; }
+    .faq-photo img { object-position: center top; }
+    .faq-list { display: flex; flex-direction: column; gap: 12px; }
+    .faq-list details { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 0 24px; transition: box-shadow .25s; }
+    .faq-list details[open] { box-shadow: 0 14px 34px -24px rgba(74, 22, 21, .4); }
+    .faq-list summary { list-style: none; cursor: pointer; padding: 20px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; font-family: var(--serif); font-size: 1.18rem; color: var(--wine); }
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after { content: "+"; font-family: var(--sans); font-size: 1.5rem; font-weight: 300; color: var(--gold); transition: transform .25s; flex: none; }
+    .faq-list details[open] summary::after { transform: rotate(45deg); }
+    .faq-list details p { color: var(--muted); font-weight: 300; padding-bottom: 22px; margin-top: -4px; }
+    .faq-list details p strong { color: var(--text); font-weight: 500; }
+    .faq h2 { margin-bottom: 14px; }
+    .faq .lead { margin-bottom: 32px; }
+
+    /* ---------- Citação ---------- */
+    .quote { margin: 30px 0 22px; padding: 20px 24px; border-left: 2px solid var(--gold); background: var(--paper); border-radius: 0 12px 12px 0; font-family: var(--serif); font-style: italic; font-size: 1.25rem; color: var(--wine); line-height: 1.4; }
+
+    /* ---------- Descanso (feature split) ---------- */
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .photo { position: relative; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+    .photo img { width: 100%; height: 100%; object-fit: cover; }
+    .rest-visual { position: relative; max-width: 460px; justify-self: center; width: 100%; }
+    .rest-visual .photo { aspect-ratio: 619 / 1000; }
+    .rest-visual .photo img { object-position: center top; }
+    .stamp { position: absolute; right: -34px; bottom: 54px; width: 150px; height: 150px; border-radius: 50%; background: var(--paper); box-shadow: var(--shadow); display: grid; place-items: center; text-align: center; transform: rotate(-8deg); }
+    .stamp .script { font-size: 1.7rem; line-height: 1.05; }
+    .rest h2 { margin-bottom: 28px; }
+    .rest h2 .script { font-size: 1.15em; display: inline-block; line-height: 1; }
+        .rest p { color: var(--muted); font-weight: 300; margin-bottom: 18px; }
+    .rest p strong { color: var(--text); font-weight: 500; }
+
+    /* ---------- Reiki para idosos ---------- */
+    .reiki { background: linear-gradient(180deg, var(--blush) 0%, #f3e4dd 100%); position: relative; overflow: hidden; }
+    .reiki::before { content: ""; position: absolute; width: 720px; height: 720px; border: 1px solid rgba(110, 38, 37, .14); border-radius: 50%; left: -260px; top: -200px; }
+    .reiki .split { grid-template-columns: 1.05fr .95fr; }
+    .reiki .photo { aspect-ratio: 780 / 830; border-radius: 50% 50% var(--radius) var(--radius) / 36% 36% var(--radius) var(--radius); }
+    .reiki h2 { margin-bottom: 18px; }
+    .reiki .lead { margin-bottom: 30px; }
+    .event { display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: center; background: var(--paper); border-radius: var(--radius); padding: 24px 28px; margin-bottom: 18px; box-shadow: 0 14px 34px -22px rgba(74, 22, 21, .35); }
+    .event-date { text-align: center; padding-right: 22px; border-right: 1px solid var(--line); }
+    .event-date strong { display: block; font-family: var(--serif); font-size: 2.6rem; line-height: 1; color: var(--wine); }
+    .event-date span { font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+    .event h3 { font-size: 1.25rem; margin-bottom: 4px; }
+    .event p { color: var(--muted); font-size: .95rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 30px; }
+    .tags span { font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(110, 38, 37, .25); color: var(--wine); }
+
+    /* ---------- Sobre ---------- */
+    .about-photo { aspect-ratio: 1179 / 900; max-width: 560px; justify-self: center; width: 100%; }
+    .about-photo img { object-position: center 30%; }
+    .about h2 { margin-bottom: 10px; }
+    .about h2 .script { font-size: 1.2em; display: inline-block; line-height: 1; position: relative; }
+    .about p { color: var(--muted); font-weight: 300; margin-top: 18px; }
+    .about p strong { color: var(--text); font-weight: 500; }
+    .values { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 32px 0; }
+    .value { display: flex; align-items: center; gap: 12px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); font-size: .78rem; letter-spacing: .22em; text-transform: uppercase; color: var(--wine); font-weight: 500; }
+    .value svg { width: 18px; height: 18px; color: var(--gold); flex: none; }
+    .signature { font-family: var(--script); font-size: 2.5rem; color: var(--wine); line-height: 1; margin-top: 8px; }
+
+    /* ---------- Como agendar ---------- */
+    .steps-wrap { background: var(--paper); }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; counter-reset: step; position: relative; }
+    .step { text-align: center; padding: 0 12px; position: relative; }
+    .step-num { width: 64px; height: 64px; margin: 0 auto 22px; border-radius: 50%; display: grid; place-items: center; font-family: var(--serif); font-size: 1.7rem; color: var(--wine); background: var(--cream); border: 1px solid var(--gold); position: relative; z-index: 1; }
+    .steps::before { content: ""; position: absolute; top: 32px; left: 16%; right: 16%; height: 1px; background: repeating-linear-gradient(90deg, var(--gold) 0 6px, transparent 6px 12px); }
+    .step h3 { font-size: 1.25rem; margin-bottom: 8px; }
+    .step p { color: var(--muted); font-weight: 300; font-size: .98rem; max-width: 30ch; margin: 0 auto; }
+    .policies { margin-top: 72px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .policy { display: flex; gap: 16px; padding: 24px; border-radius: var(--radius); background: var(--cream); border: 1px solid var(--line); }
+    .policy svg { width: 26px; height: 26px; color: var(--wine); flex: none; margin-top: 2px; }
+    .policy strong { display: block; font-weight: 500; margin-bottom: 4px; }
+    .policy p { color: var(--muted); font-size: .93rem; font-weight: 300; line-height: 1.6; }
+
+    /* ---------- Localização ---------- */
+    .location-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 28px; align-items: stretch; }
+    .info-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 40px; display: flex; flex-direction: column; gap: 26px; }
+    .info-item { display: flex; gap: 16px; }
+    .info-item .ic { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--blush); color: var(--wine); flex: none; }
+    .info-item .ic svg { width: 20px; height: 20px; }
+    .info-item h4 { font-family: var(--sans); font-size: .74rem; letter-spacing: .2em; text-transform: uppercase; color: var(--wine); font-weight: 500; margin-bottom: 4px; }
+    .info-item p, .info-item a { color: var(--muted); font-size: .98rem; }
+    .info-item a:hover { color: var(--wine); text-decoration: underline; }
+    .hours { width: 100%; border-collapse: collapse; font-size: .96rem; color: var(--muted); }
+    .hours td { padding: 4px 0; }
+    .hours td:last-child { text-align: right; color: var(--text); font-weight: 500; }
+    .hours tr.closed td:last-child { color: var(--muted); font-weight: 400; }
+    .map { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); min-height: 420px; box-shadow: var(--shadow); background: var(--blush); }
+    .map iframe { width: 100%; height: 100%; min-height: 420px; border: 0; display: block; filter: saturate(.85) sepia(.08); }
+
+    /* ---------- CTA final ---------- */
+    .cta { background: var(--wine); color: #f6e7dd; text-align: center; padding: 100px 0; position: relative; overflow: hidden; }
+    .cta::before, .cta::after { content: ""; position: absolute; border: 1px solid rgba(255, 255, 255, .12); border-radius: 50%; }
+    .cta::before { width: 520px; height: 520px; left: -180px; bottom: -280px; }
+    .cta::after { width: 380px; height: 380px; right: -120px; top: -180px; }
+    .cta h2 { color: #fff; max-width: 760px; margin: 0 auto 18px; }
+    .cta h2 .script { color: #f2cfc4; font-size: 1.15em; }
+    .cta p { color: #ecd8cf; font-weight: 300; max-width: 560px; margin: 0 auto 36px; font-size: 1.1rem; }
+    .cta .actions { justify-content: center; }
+    .cta .btn-ghost { color: #fff; border-color: rgba(255, 255, 255, .4); }
+    .cta .btn-ghost:hover { background: #fff; color: var(--wine); }
+
+    /* ---------- Footer ---------- */
+    footer { background: var(--wine-deep); color: #d9c1b8; padding: 56px 0 32px; font-size: .92rem; }
+    .f-top { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; padding-bottom: 40px; border-bottom: 1px solid rgba(255, 255, 255, .1); }
+    .f-brand strong { font-family: var(--serif); font-size: 1.6rem; color: #fff; font-weight: 600; display: block; letter-spacing: .03em; }
+    .f-brand .script { color: #f2cfc4; font-size: 1.7rem; display: block; margin: 4px 0 12px; }
+    .f-brand p { max-width: 34ch; font-weight: 300; }
+    footer h4 { font-family: var(--sans); font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: #fff; font-weight: 500; margin-bottom: 16px; }
+    footer ul { list-style: none; }
+    footer li { margin-bottom: 9px; }
+    footer a:hover { color: #fff; }
+    .f-bottom { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 26px; font-size: .84rem; color: #b89c93; }
+
+    /* ---------- WhatsApp flutuante ---------- */
+    .wa-float { position: fixed; right: 22px; bottom: 22px; z-index: 60; width: 60px; height: 60px; border-radius: 50%; background: #25d366; color: #fff; display: grid; place-items: center; box-shadow: 0 14px 30px -10px rgba(0, 0, 0, .4); transition: transform .2s; }
+    .wa-float:hover { transform: scale(1.07); }
+    .wa-float svg { width: 30px; height: 30px; }
+
+    /* ---------- Animação de entrada ---------- */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .ribbon-track { animation: none; }
+    }
+
+    /* ---------- Responsivo ---------- */
+    @media (max-width: 1020px) {
+      .benefits, .service-grid, .special-grid { grid-template-columns: 1fr 1fr; }
+      .help .split, .faq .split { grid-template-columns: 1fr 1fr; }
+      .service-grid .service:last-child { grid-column: 1 / -1; }
+      .policies { grid-template-columns: 1fr; }
+      .split, .reiki .split { gap: 56px; }
+    }
+    @media (max-width: 860px) {
+      .menu-toggle { display: grid; place-items: center; }
+      .nav-links { position: fixed; inset: 76px 0 auto 0; flex-direction: column; align-items: stretch; gap: 0; background: var(--cream); border-bottom: 1px solid var(--line); padding: 8px 20px 22px; box-shadow: 0 20px 30px -20px rgba(74, 22, 21, .35); transform: translateY(-8px); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; }
+      .nav-links.open { opacity: 1; transform: none; pointer-events: auto; }
+      .nav-links a:not(.btn) { padding: 14px 0; border-bottom: 1px solid var(--line); }
+      .nav-links a:not(.btn)::after { display: none; }
+      .nav-links .btn { margin-top: 16px; padding: 14px; }
+      .hero { padding: 40px 0 72px; }
+      .hero-grid, .split, .reiki .split, .help .split, .faq .split, .location-grid { grid-template-columns: 1fr; }
+      .faq-photo { position: relative; top: 0; max-width: 420px; width: 100%; justify-self: center; aspect-ratio: 4 / 3; }
+      .hero-visual { order: -1; width: min(340px, 82%); }
+      .float-card { left: -24px; bottom: 28px; }
+      .reiki .photo { max-width: 460px; margin: 0 auto; width: 100%; }
+      .rest-visual { max-width: 380px; }
+      .stamp { right: -12px; width: 124px; height: 124px; }
+      .stamp .script { font-size: 1.4rem; }
+      .steps { grid-template-columns: 1fr; gap: 40px; }
+      .steps::before { display: none; }
+      .f-top { grid-template-columns: 1fr 1fr; }
+      .f-brand { grid-column: 1 / -1; }
+      section.block { padding: 84px 0; }
+    }
+    @media (max-width: 600px) {
+      body { font-size: 1rem; }
+      .container { width: calc(100% - 32px); }
+      .benefits, .service-grid, .values, .conditions { grid-template-columns: 1fr; }
+      .special-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+      .special-body { padding: 16px 16px 18px; }
+      .special-body h4 { font-size: 1.08rem; }
+      .special-body p { display: none; }
+      .faq-list details { padding: 0 18px; }
+      .faq-list summary { font-size: 1.05rem; }
+      .service-grid .service:last-child { grid-column: auto; }
+      .section-head { margin-bottom: 40px; }
+      .info-card { padding: 28px 22px; }
+      .event { grid-template-columns: 1fr; text-align: center; }
+      .event-date { border-right: 0; border-bottom: 1px solid var(--line); padding: 0 0 14px; }
+      .actions .btn { flex: 1 1 100%; }
+      .brand-text span { display: none; }
+      .trust { gap: 14px 22px; }
+      .f-top { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <!-- Ícones reutilizáveis -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20Z"/></symbol>
+      <symbol id="i-hands" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4 13V8.5a1.3 1.3 0 0 1 2.6 0V12m0-2.5V6.8a1.3 1.3 0 0 1 2.6 0V12m0-4.2a1.3 1.3 0 0 1 2.6 0V13c0 3.5-2 6.5-5.5 7.5M20 13V8.5a1.3 1.3 0 0 0-2.6 0V12m0-2.5V6.8a1.3 1.3 0 0 0-2.6 0V12"/><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M14.8 12v1c0 3.5 1.6 6.5 5.2 7.5"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 19c0-8 5-13 15-14-1 10-6 15-14 15"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M5 19 13 11"/></symbol>
+      <symbol id="i-lotus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M12 4c2 2.4 2.8 5 2.8 7.4S13.9 16 12 18c-1.9-2-2.8-4.2-2.8-6.6S10 6.4 12 4Z"/><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M9.4 9.2C6.8 8.6 4.6 9 3 10c.6 4.4 4.4 8 9 8M14.6 9.2c2.6-.6 4.8-.2 6.4.8-.6 4.4-4.4 8-9 8"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0Z"/></symbol>
+      <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 3 5 6v5c0 4.6 3 8.4 7 10 4-1.6 7-5.4 7-10V6l-7-3Z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M5 4h3.5l1.5 4-2 1.5a11 11 0 0 0 6.5 6.5l1.5-2 4 1.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+    </defs>
+  </svg>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="DN Massoterapia — início">
+        <img src="img/logo-mark.png" alt="" width="450" height="270" />
+        <span class="brand-text"><strong>DN Massoterapia</strong><span>Dáfini Nascimento</span></span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav class="nav-links" id="menu">
+        <a href="#servicos">Serviços</a>
+        <a href="#reiki">Reiki para Idosos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#localizacao">Contato</a>
+        <a class="btn btn-primary" href="https://wa.me/5571993530503?text=Ol%C3%A1%2C%20D%C3%A1fini!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer">
+          <svg><use href="#i-wa"/></svg> Agendar
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="eyebrow">Massoterapia &bull; Reiki &bull; Tarô Terapêutico</span>
+          <h1>Muito mais do que <span class="script">60 minutos</span> de massagem.</h1>
+          <p class="lead">Uma pausa de verdade no meio da rotina. Com a <strong>Dáfini Nascimento</strong>, cada sessão é pensada para aliviar as tensões do corpo, acalmar a mente e devolver a você o tempo de simplesmente <em>estar</em>.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://wa.me/5571993530503?text=Ol%C3%A1%2C%20D%C3%A1fini!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer">
+              <svg><use href="#i-wa"/></svg> Agendar pelo WhatsApp
+            </a>
+            <a class="btn btn-ghost" href="#servicos">Ver serviços e valores</a>
+          </div>
+          <div class="trust">
+            <div><svg><use href="#i-pin"/></svg> Dois de Julho, Salvador – BA</div>
+            <div><svg><use href="#i-cal"/></svg> Atendimento com hora marcada</div>
+            <div><svg><use href="#i-heart"/></svg> Cuidado individualizado</div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <svg class="sparkle s1"><use href="#i-star"/></svg>
+          <svg class="sparkle s2"><use href="#i-star"/></svg>
+          <div class="arch"><img src="img/massagem.jpg" alt="Dáfini Nascimento, com o uniforme da DN Massoterapia, realizando uma massagem" width="600" height="1320" fetchpriority="high" /></div>
+          <div class="float-card">
+            <span class="script">Dáfini Nascimento</span>
+            <small>Massoterapeuta &amp; Reikiana</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAIXA ============ -->
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <span>Autocuidado</span><span>Presença</span><span>Equilíbrio</span><span>Vida real</span><span>Descansar também é produtivo</span>
+        <span>Autocuidado</span><span>Presença</span><span>Equilíbrio</span><span>Vida real</span><span>Descansar também é produtivo</span>
+      </div>
+    </div>
+
+    <!-- ============ O QUE VOCÊ RECEBE ============ -->
+    <section class="block" id="beneficios">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">A experiência</span>
+          <h2>O que você recebe ao investir em uma <em>sessão de massoterapia?</em></h2>
+          <p class="lead">Não é só a massagem. É todo o cuidado que acontece antes, durante e depois dela.</p>
+        </div>
+        <div class="benefits">
+          <article class="benefit reveal">
+            <span class="num">01</span>
+            <h3>Escuta atenta</h3>
+            <p>Antes de começar, conversamos sobre suas dores, sua rotina e o que você precisa naquele dia. Nenhuma sessão é igual à outra.</p>
+          </article>
+          <article class="benefit reveal">
+            <span class="num">02</span>
+            <h3>Técnica sob medida</h3>
+            <p>Manobras escolhidas para o seu corpo: mais profundas para nós e tensões persistentes, mais suaves para relaxar e desacelerar.</p>
+          </article>
+          <article class="benefit reveal">
+            <span class="num">03</span>
+            <h3>Alívio das tensões</h3>
+            <p>Menos rigidez em ombros, pescoço e lombar, mais mobilidade e aquela leveza que acompanha você pelo resto do dia.</p>
+          </article>
+          <article class="benefit reveal">
+            <span class="num">04</span>
+            <h3>Ambiente acolhedor</h3>
+            <p>Luz suave, toalhas limpas, silêncio e privacidade. Um espaço preparado para você se sentir segura e à vontade.</p>
+          </article>
+          <article class="benefit reveal">
+            <span class="num">05</span>
+            <h3>Um tempo só seu</h3>
+            <p>Sem notificações, sem tarefas, sem precisar dar conta de nada. Só você, sua respiração e o seu corpo.</p>
+          </article>
+          <article class="benefit reveal">
+            <span class="num">06</span>
+            <h3>Cuidado que continua</h3>
+            <p>Ao final, orientações simples de autocuidado para prolongar os benefícios da sessão no seu dia a dia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ A MASSOTERAPIA PODE ME AJUDAR? ============ -->
+    <section class="block help" id="ajuda">
+      <div class="container split">
+        <figure class="photo help-photo reveal">
+          <img src="img/espaco.jpg" alt="Sala de atendimento da DN Massoterapia, com maca, toalha e quadro de pedras e velas" width="559" height="900" loading="lazy" />
+          <figcaption><strong>O espaço:</strong> sala reservada, limpa e preparada para o seu atendimento.</figcaption>
+        </figure>
+        <div class="reveal">
+          <span class="eyebrow">E agora?</span>
+          <h2>A massoterapia pode <em>me ajudar?</em></h2>
+          <p class="lead">Mais do que relaxar, a massagem é um cuidado natural que pode aliviar diversos desconfortos por meio do toque. Veja algumas situações em que ela pode fazer parte da sua rotina:</p>
+          <div class="conditions">
+            <div class="condition"><svg><use href="#i-check"/></svg> Dores nas costas, pescoço e ombros</div>
+            <div class="condition"><svg><use href="#i-check"/></svg> Tensão e rigidez muscular</div>
+            <div class="condition"><svg><use href="#i-check"/></svg> Estresse e ansiedade do dia a dia</div>
+            <div class="condition"><svg><use href="#i-check"/></svg> Dificuldade para relaxar e dormir</div>
+            <div class="condition"><svg><use href="#i-check"/></svg> Pernas cansadas e sensação de inchaço</div>
+            <div class="condition"><svg><use href="#i-check"/></svg> Gestação, com drenagem linfática</div>
+          </div>
+          <p class="disclaimer">A massoterapia é um cuidado complementar e não substitui o acompanhamento médico.</p>
+          <a class="btn btn-primary" href="https://wa.me/5571993530503?text=Ol%C3%A1%2C%20D%C3%A1fini%21%20Gostaria%20de%20saber%20se%20a%20massoterapia%20pode%20me%20ajudar." target="_blank" rel="noopener noreferrer">
+            <svg><use href="#i-wa"/></svg> Conte o que você está sentindo
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="block services" id="servicos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Serviços &amp; Valores</span>
+          <h2>Escolha o cuidado <em>certo para você</em></h2>
+          <p class="lead">Sessões individuais, presenciais e com hora marcada. Na dúvida sobre qual escolher? Me chame no WhatsApp que eu te ajudo.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service reveal">
+            <div class="service-icon"><svg><use href="#i-hands"/></svg></div>
+            <h3>Massagem Terapêutica e Profunda</h3>
+            <p>Trabalho focado para liberar tensões musculares persistentes e aliviar a sobrecarga do dia a dia.</p>
+            <ul>
+              <li>Dores nas costas, pescoço e ombros</li>
+              <li>Nós e contraturas musculares</li>
+              <li>Melhora da mobilidade</li>
+            </ul>
+            <div class="prices">
+              <div class="price-row"><span>60 minutos</span><strong>R$ 90</strong></div>
+              <div class="price-row"><span>90 minutos</span><strong>R$ 130</strong></div>
+            </div>
+            <a class="btn btn-ghost" href="https://wa.me/5571993530503?text=Ol%C3%A1%2C%20D%C3%A1fini!%20Gostaria%20de%20agendar%20uma%20Massagem%20Terap%C3%AAutica." target="_blank" rel="noopener noreferrer">Agendar esta sessão</a>
+          </article>
+
+          <article class="service featured reveal">
+            <span class="badge">Mais procurada</span>
+            <div class="service-icon"><svg><use href="#i-leaf"/></svg></div>
+            <h3>Relaxamento e Alívio do Estresse</h3>
+            <p>Movimentos suaves e contínuos que acalmam o sistema nervoso e convidam o corpo a descansar por inteiro.</p>
+            <ul>
+              <li>Estresse, ansiedade e cansaço mental</li>
+              <li>Qualidade do sono</li>
+              <li>Sensação de leveza e bem-estar</li>
+            </ul>
+            <div class="prices">
+              <div class="price-row"><span>60 minutos</span><strong>R$ 90</strong></div>
+              <div class="price-row"><span>75 minutos</span><strong>R$ 110</strong></div>
+            </div>
+            <a class="btn btn-light" href="https://wa.me/5571993530503?text=Ol%C3%A1%2C%20D%C3%A1fini!%20Gostaria%20de%20agendar%20uma%20Massagem%20Relaxante." target="_blank" rel="noopener noreferrer">Agendar esta sessão</a>
+          </article>
+
+          <article class="service reveal">
+            <div class="service-icon"><svg><use href="#i-lotus"/></svg></div>
+            <h3>Reiki</h3>
+            <p>Terapia integrativa de imposição das mãos que promove relaxamento profundo, acolhimento e equilíbrio energético.</p>
+            <ul>
+              <li>Equilíbrio energético e emocional</li>
+              <li>Calma, presença e bem-estar</li>
+              <li>Pode ser combinado com a massagem</li>
+            </ul>
+            <div class="prices">
+              <div class="price-row"><span>Sessão individual</span><strong class="small">Sob consulta</strong></div>
+              <div class="price-row"><span>Massoterapia + Reiki</span><strong class="small">Sob consulta</strong></div>
+            </div>
+            <a class="btn btn-ghost" href="https://wa.me/5571993530503?text=Ol%C3%A1%2C%20D%C3%A1fini%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20Reiki." target="_blank" rel="noopener noreferrer">Consultar valores</a>
+          </article>
+        </div>
+        <p class="note">Valores por sessão individual. Formas de pagamento e horários disponíveis são confirmados no agendamento.</p>
+
+        <div class="special-head reveal">
+          <h3>Cuidados <em>especiais</em></h3>
+          <p>Atendimentos pensados para momentos específicos da sua vida. Valores sob consulta.</p>
+        </div>
+        <div class="special-grid">
+          <article class="special reveal">
+            <div class="special-img"><img src="img/massagem-reiki.jpg" alt="Dáfini Nascimento aplicando Reiki, com cristais sobre a mesa" width="495" height="1050" loading="lazy" /></div>
+            <div class="special-body">
+              <span class="kicker">Corpo + mente</span>
+              <h4>Massoterapia + Reiki</h4>
+              <p>E se você cuidasse do corpo e reservasse um momento para a mente na mesma sessão?</p>
+              <a href="https://wa.me/5571993530503?text=Ol%C3%A1%2C%20D%C3%A1fini%21%20Tenho%20interesse%20na%20sess%C3%A3o%20de%20Massoterapia%20%2B%20Reiki." target="_blank" rel="noopener noreferrer">Quero conhecer <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="special reveal">
+            <div class="special-img"><img src="img/gestacao.jpg" alt="Gestante com as mãos sobre a barriga" width="600" height="1160" loading="lazy" /></div>
+            <div class="special-body">
+              <span class="kicker">Gestantes</span>
+              <h4>Drenagem linfática na gestação</h4>
+              <p>Um cuidado que acompanha as mudanças do seu corpo e ajuda a aliviar o inchaço e o peso nas pernas.</p>
+              <a href="https://wa.me/5571993530503?text=Ol%C3%A1%2C%20D%C3%A1fini%21%20Gostaria%20de%20saber%20sobre%20a%20drenagem%20linf%C3%A1tica%20na%20gesta%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Saber mais <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="special reveal">
+            <div class="special-img"><img src="img/taro.jpg" alt="Dáfini Nascimento sentada, com símbolos do Reiki na parede ao fundo" width="759" height="900" loading="lazy" /></div>
+            <div class="special-body">
+              <span class="kicker">Autoconhecimento</span>
+              <h4>Tarô Terapêutico</h4>
+              <p>Um espaço de escuta e reflexão para ganhar clareza e sair da paralisia na hora de decidir.</p>
+              <a href="https://wa.me/5571993530503?text=Ol%C3%A1%2C%20D%C3%A1fini%21%20Gostaria%20de%20agendar%20uma%20consulta%20de%20Tar%C3%B4%20Terap%C3%AAutico." target="_blank" rel="noopener noreferrer">Agendar consulta <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="special reveal">
+            <div class="special-img"><img src="img/eventos.jpg" alt="Dáfini Nascimento sorrindo, de jaleco branco" width="465" height="1090" loading="lazy" /></div>
+            <div class="special-body">
+              <span class="kicker">Eventos</span>
+              <h4>Massoterapia para eventos</h4>
+              <p>Casamentos, formaturas, aniversários e eventos em geral: um toque de bem-estar para deixar seus convidados nas nuvens.</p>
+              <a href="https://wa.me/5571993530503?text=Ol%C3%A1%2C%20D%C3%A1fini%21%20Gostaria%20de%20um%20or%C3%A7amento%20de%20massoterapia%20para%20um%20evento." target="_blank" rel="noopener noreferrer">Pedir orçamento <svg><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DESCANSO ============ -->
+    <section class="block" id="descanso">
+      <div class="container split">
+        <div class="rest-visual reveal">
+          <div class="photo"><img src="img/descanso.jpg" alt="Dáfini sorrindo, de roupão, segurando uma caneca: um momento de descanso" width="619" height="1000" loading="lazy" /></div>
+          <div class="stamp"><span class="script">50 min<br />só para você</span></div>
+        </div>
+        <div class="rest reveal">
+          <span class="eyebrow">Um convite</span>
+          <h2>Você consegue ficar 50 minutos sem precisar <span class="script">resolver nada?</span></h2>
+          <p>A gente passa o dia inteiro cumprindo funções: trabalho, casa, família, mensagens. Durante a sessão, <strong>nada disso precisa de você</strong>.</p>
+          <p>Sem função. Sem dar conta. Só um tempo protegido para o seu corpo soltar o que vem carregando e a sua mente, finalmente, desacelerar.</p>
+          <a class="btn btn-primary" href="https://wa.me/5571993530503?text=Ol%C3%A1%2C%20D%C3%A1fini!%20Quero%20reservar%20um%20tempo%20s%C3%B3%20para%20mim." target="_blank" rel="noopener noreferrer">
+            Quero esse tempo para mim <svg><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REIKI PARA IDOSOS ============ -->
+    <section class="block reiki" id="reiki">
+      <div class="container split">
+        <div class="reveal">
+          <span class="eyebrow">Projeto social &bull; Reiki para Idosos</span>
+          <h2>Cuidado não tem idade.</h2>
+          <p class="lead">O Reiki também pode ser um momento de pausa, presença e acolhimento para pessoas idosas. Por isso, toda semana, faço um envio coletivo de Reiki à distância, aberto e gratuito.</p>
+          <div class="event">
+            <div class="event-date"><strong>20h</strong><span>Sextas</span></div>
+            <div>
+              <h3>Toda sexta-feira, às 20h</h3>
+              <p>Envio coletivo de Reiki à distância. Basta fazer parte da comunidade no WhatsApp e reservar um momento tranquilo no horário.</p>
+            </div>
+          </div>
+          <div class="tags">
+            <span>Gratuito</span><span>À distância</span><span>Coletivo</span><span>Para idosos</span>
+          </div>
+          <a class="btn btn-sage" href="https://wa.me/5571993530503?text=Ol%C3%A1%2C%20D%C3%A1fini!%20Gostaria%20de%20entrar%20na%20Comunidade%20Reiki%20para%20Idosos." target="_blank" rel="noopener noreferrer">
+            <svg><use href="#i-wa"/></svg> Entrar na Comunidade Reiki
+          </a>
+        </div>
+        <div class="photo reveal"><img src="img/reiki.jpg" alt="Dáfini Nascimento sorrindo ao lado de um senhor idoso" width="780" height="830" loading="lazy" /></div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="block about" id="sobre">
+      <div class="container split">
+        <div class="photo about-photo reveal"><img src="img/sobre.jpg" alt="Dáfini Nascimento sorrindo ao pôr do sol, entre coqueiros" width="1179" height="730" loading="lazy" /></div>
+        <div class="reveal">
+          <span class="eyebrow">Sobre mim</span>
+          <h2>Descansar <span class="script highlight">também é</span> produtivo.</h2>
+          <p>Olá! Eu sou a <strong>Dáfini Nascimento</strong>, massoterapeuta, reikiana e idealizadora da <strong>DN Massoterapia</strong>.</p>
+          <p>Acredito que cuidar de si não é luxo, é necessidade. Por isso, cada atendimento é um espaço seguro para você desacelerar, ser ouvida e sair mais leve do que entrou.</p>
+          <p>No meu espaço no Dois de Julho, em Salvador, uno técnicas manuais de massoterapia a práticas integrativas como o <strong>Reiki</strong> e o <strong>Tarô Terapêutico</strong>, sempre respeitando o seu tempo e a sua história.</p>
+          <div class="values">
+            <div class="value"><svg><use href="#i-check"/></svg> Autocuidado</div>
+            <div class="value"><svg><use href="#i-check"/></svg> Presença</div>
+            <div class="value"><svg><use href="#i-check"/></svg> Equilíbrio</div>
+            <div class="value"><svg><use href="#i-check"/></svg> Vida real</div>
+          </div>
+          <p>E eu vivo o que proponho: movimento, pausa e pequenas escolhas diárias de autocuidado. Porque cuidar de mim também é uma escolha.</p>
+          <blockquote class="quote">“Eu escolho não me deixar para depois.”</blockquote>
+          <div class="signature">Dáfini Nascimento</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMO AGENDAR ============ -->
+    <section class="block steps-wrap" id="agendar">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Como agendar</span>
+          <h2>Simples assim, <em>em três passos</em></h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step-num">1</div>
+            <h3>Chame no WhatsApp</h3>
+            <p>Me conte o que você está sentindo e qual tipo de cuidado procura.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">2</div>
+            <h3>Escolha seu horário</h3>
+            <p>Combinamos juntas o melhor dia, horário e a duração da sessão.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">3</div>
+            <h3>Chegue e desacelere</h3>
+            <p>O resto é comigo. Você só precisa estar presente.</p>
+          </div>
+        </div>
+
+        <div class="policies">
+          <div class="policy reveal">
+            <svg><use href="#i-cal"/></svg>
+            <div><strong>Reagendamento</strong><p>Precisa remarcar? Avise com pelo menos 24 horas de antecedência.</p></div>
+          </div>
+          <div class="policy reveal">
+            <svg><use href="#i-clock"/></svg>
+            <div><strong>Chegada</strong><p>Na primeira sessão, chegue de 5 a 10 minutos antes para conversarmos com calma.</p></div>
+          </div>
+          <div class="policy reveal">
+            <svg><use href="#i-shield"/></svg>
+            <div><strong>Privacidade</strong><p>Seus dados e tudo o que é compartilhado nos atendimentos são estritamente confidenciais.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DÚVIDAS ============ -->
+    <section class="block faq" id="duvidas">
+      <div class="container split">
+        <div class="photo faq-photo reveal"><img src="img/massagem-costas.jpg" alt="Dáfini Nascimento realizando massagem nas costas de um cliente" width="600" height="920" loading="lazy" /></div>
+        <div class="reveal">
+          <span class="eyebrow">Dúvidas frequentes</span>
+          <h2>Massagem boa precisa <em>doer?</em></h2>
+          <p class="lead">A resposta pode surpreender você. Veja essa e outras perguntas que eu recebo com frequência.</p>
+          <div class="faq-list">
+            <details open>
+              <summary>Massagem boa precisa doer?</summary>
+              <p><strong>Não.</strong> Uma boa massagem respeita os limites do seu corpo. Em áreas mais tensas pode haver algum desconforto, mas a pressão é sempre ajustada com você durante a sessão. Dor excessiva faz o músculo se contrair, e não relaxar.</p>
+            </details>
+            <details>
+              <summary>Qual massagem é a ideal para mim?</summary>
+              <p>Depende do que você está sentindo. Para dores e nós musculares, a <strong>terapêutica</strong> costuma ser a melhor opção. Para estresse e cansaço mental, a <strong>relaxante</strong>. Na conversa inicial, eu te ajudo a escolher.</p>
+            </details>
+            <details>
+              <summary>Posso fazer massagem e Reiki na mesma sessão?</summary>
+              <p>Sim! A sessão de <strong>Massoterapia + Reiki</strong> une o cuidado com o corpo a um momento de pausa para a mente. Consulte os valores pelo WhatsApp.</p>
+            </details>
+            <details>
+              <summary>Gestantes podem fazer massagem?</summary>
+              <p>Sim, com técnicas adequadas, como a <strong>drenagem linfática na gestação</strong>, que acompanha as mudanças do corpo. Recomendo conversar com o seu obstetra antes de iniciar.</p>
+            </details>
+            <details>
+              <summary>Você atende em eventos?</summary>
+              <p>Sim. Levo a experiência da massoterapia para <strong>casamentos, formaturas, aniversários e eventos em geral</strong>. Peça um orçamento pelo WhatsApp informando a data e o número de convidados.</p>
+            </details>
+            <details>
+              <summary>Como participar do Reiki para Idosos?</summary>
+              <p>É gratuito: o envio coletivo à distância acontece <strong>toda sexta-feira, às 20h</strong>. Basta entrar na Comunidade Reiki pelo WhatsApp.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOCALIZAÇÃO ============ -->
+    <section class="block" id="localizacao">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Localização &amp; Contato</span>
+          <h2>No coração de <em>Salvador</em></h2>
+          <p class="lead">Atendimento presencial com hora marcada, no bairro Dois de Julho, Centro.</p>
+        </div>
+        <div class="location-grid">
+          <div class="info-card reveal">
+            <div class="info-item">
+              <span class="ic"><svg><use href="#i-pin"/></svg></span>
+              <div>
+                <h4>Endereço</h4>
+                <p>Av. Sete de Setembro, 880<br />Edifício Poty, Sala 203<br />Dois de Julho, Salvador – BA</p>
+                <a href="https://maps.google.com/?q=Av.+Sete+de+Setembro,+880,+Dois+de+Julho,+Salvador,+BA" target="_blank" rel="noopener noreferrer">Como chegar &rarr;</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="ic"><svg><use href="#i-phone"/></svg></span>
+              <div>
+                <h4>Telefone / WhatsApp</h4>
+                <a href="https://wa.me/5571993530503" target="_blank" rel="noopener noreferrer">(71) 99353-0503</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="ic"><svg><use href="#i-ig"/></svg></span>
+              <div>
+                <h4>Instagram</h4>
+                <a href="https://instagram.com/dafini.nascimento" target="_blank" rel="noopener noreferrer">@dafini.nascimento</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="ic"><svg><use href="#i-clock"/></svg></span>
+              <div style="flex:1">
+                <h4>Horário de atendimento</h4>
+                <table class="hours">
+                  <tr><td>Segunda a sexta</td><td>09:00 – 18:00</td></tr>
+                  <tr><td>Sábado</td><td>09:00 – 15:00</td></tr>
+                  <tr class="closed"><td>Domingo</td><td>Fechado</td></tr>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="map reveal">
+            <iframe
+              title="Mapa: DN Massoterapia, Av. Sete de Setembro, 880, Dois de Julho, Salvador"
+              src="https://maps.google.com/maps?q=Av.%20Sete%20de%20Setembro,%20880,%20Dois%20de%20Julho,%20Salvador,%20BA&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA FINAL ============ -->
+    <section class="cta">
+      <div class="container reveal">
+        <h2>Você não precisa chegar no limite para começar <span class="script">a se cuidar.</span></h2>
+        <p>Seu corpo, sua mente e a sua energia também merecem espaço na sua rotina. Reserve agora o seu horário.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="https://wa.me/5571993530503?text=Ol%C3%A1%2C%20D%C3%A1fini!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer">
+            <svg><use href="#i-wa"/></svg> Agendar minha sessão
+          </a>
+          <a class="btn btn-ghost" href="https://instagram.com/dafini.nascimento" target="_blank" rel="noopener noreferrer">
+            <svg><use href="#i-ig"/></svg> Seguir no Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="f-top">
+        <div class="f-brand">
+          <strong>DN Massoterapia</strong>
+          <span class="script">Dáfini Nascimento</span>
+          <p>Massoterapia, drenagem linfática, Reiki e Tarô Terapêutico em Salvador. Autocuidado, presença e equilíbrio na vida real.</p>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#servicos">Serviços e valores</a></li>
+            <li><a href="#reiki">Reiki para Idosos</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#agendar">Como agendar</a></li>
+            <li><a href="#duvidas">Dúvidas frequentes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="https://wa.me/5571993530503" target="_blank" rel="noopener noreferrer">(71) 99353-0503</a></li>
+            <li><a href="https://instagram.com/dafini.nascimento" target="_blank" rel="noopener noreferrer">@dafini.nascimento</a></li>
+            <li>Av. Sete de Setembro, 880 – Sala 203<br />Dois de Julho, Salvador – BA</li>
+          </ul>
+        </div>
+      </div>
+      <div class="f-bottom">
+        <span>&copy; <span id="year"></span> DN Massoterapia — Dáfini Nascimento. Todos os direitos reservados.</span>
+        <a href="#top">Voltar ao topo &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/5571993530503?text=Ol%C3%A1%2C%20D%C3%A1fini!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o." target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp">
+    <svg><use href="#i-wa"/></svg>
+  </a>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Sombra no header ao rolar
+    const header = document.querySelector("header");
+    const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 8);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+
+    // Menu mobile
+    const toggle = document.querySelector(".menu-toggle");
+    const menu = document.getElementById("menu");
+    toggle.addEventListener("click", () => {
+      const open = menu.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open);
+      toggle.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+    });
+    menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+      menu.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+    }));
+
+    // Animação de entrada
+    const items = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+      }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+      items.forEach(el => io.observe(el));
+    } else {
+      items.forEach(el => el.classList.add("in"));
+    }
+  </script>
+</body>
+</html>
