@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[Your Name], RMT | Massage Therapy in Mahogany, Calgary</title>
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --surface: #ffffff;
+      --text: #1f2924;
+      --muted: #526059;
+      --accent: #2f5d50;
+      --accent-dark: #22453b;
+      --border: #dfe5e1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 68px;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.95rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .btn:hover {
+      background: var(--accent-dark);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+    }
+
+    .hero {
+      padding: 64px 0 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 4vw, 2.8rem);
+      line-height: 1.2;
+      margin-bottom: 16px;
+      max-width: 720px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 620px;
+      margin-bottom: 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    section {
+      padding: 52px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.55rem;
+      margin-bottom: 8px;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 22px;
+    }
+
+    .card h3 {
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+
+    .rate {
+      font-weight: 700;
+      color: var(--accent);
+      font-size: 0.95rem;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+    }
+
+    ul {
+      padding-left: 18px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    footer {
+      padding: 36px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">[Your Name], RMT</a>
+      <nav class="nav-links">
+        <a href="#services">Services &amp; Rates</a>
+        <a href="#about">About</a>
+        <a href="#location">Location &amp; Hours</a>
+        <a class="btn" href="[YOUR_BOOKING_LINK]" target="_blank" rel="noopener">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Therapeutic Massage in Mahogany, Calgary</h1>
+        <p>
+          Evidence-informed treatment for chronic tension, sports recovery, posture strain, and stress—tailored to your goals in southeast Calgary.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="[YOUR_BOOKING_LINK]" target="_blank" rel="noopener">Book an Appointment</a>
+          <a class="btn btn-outline" href="#services">View Services &amp; Rates</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2>Services &amp; Rates</h2>
+        <p class="section-sub">Every session includes targeted assessment, hands-on treatment, and home-care guidance.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Therapeutic &amp; Deep Tissue</h3>
+            <p>Focused work to release stubborn muscle tension, improve mobility, and address repetitive strain.</p>
+            <div class="rate">60 min — $[XX] &bull; 90 min — $[XXX]</div>
+          </div>
+          <div class="card">
+            <h3>Relaxation &amp; Stress Relief</h3>
+            <p>Smooth, unhurried techniques to calm the nervous system, ease general stiffness, and restore rest.</p>
+            <div class="rate">60 min — $[XX] &bull; 75 min — $[XX]</div>
+          </div>
+          <div class="card">
+            <h3>Sports &amp; Recovery</h3>
+            <p>Pre- or post-activity treatment to support athletic recovery, joint mobility, and tissue resilience.</p>
+            <div class="rate">45 min — $[XX] &bull; 60 min — $[XX]</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container two-col">
+        <div>
+          <h2>About Your Therapist</h2>
+          <p class="section-sub">Calm, attentive care with clear communication.</p>
+          <p style="color: var(--muted); margin-bottom: 14px;">
+            I am [Your Name], a Registered Massage Therapist serving clients in Mahogany and surrounding southeast Calgary communities. Sessions are paced to your comfort level with clear check-ins on pressure and focus areas.
+          </p>
+          <p style="color: var(--muted);">
+            <strong>Credentials:</strong> [Your Diploma/Certification], [Your Provincial/Association Registration, e.g., CRMTA / NHPC / CMMOTA]. Direct billing available for eligible insurance plans: [List Insurers or "Receipts provided for reimbursement"].
+          </p>
+        </div>
+        <div class="card">
+          <h3>Clinic Policies</h3>
+          <ul>
+            <li><strong>Cancellation Notice:</strong> Please provide at least 24 hours' notice to reschedule or cancel.</li>
+            <li><strong>Arrival:</strong> Arrive 5–10 minutes early for your first visit to complete health history intake.</li>
+            <li><strong>Privacy:</strong> Client health records and session notes are kept strictly confidential.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="location">
+      <div class="container two-col">
+        <div>
+          <h2>Location &amp; Hours</h2>
+          <p class="section-sub">Conveniently located in Mahogany, SE Calgary.</p>
+          <p style="color: var(--muted); margin-bottom: 8px;"><strong>Address:</strong> [Street Address], Mahogany, Calgary, AB</p>
+          <p style="color: var(--muted); margin-bottom: 8px;"><strong>Phone:</strong> [Phone Number]</p>
+          <p style="color: var(--muted);"><strong>Email:</strong> [Email Address]</p>
+        </div>
+        <div>
+          <h3>Hours of Operation</h3>
+          <ul>
+            <li><strong>Monday – Friday:</strong> [e.g., 9:00 AM – 6:00 PM]</li>
+            <li><strong>Saturday:</strong> [e.g., 9:00 AM – 3:00 PM]</li>
+            <li><strong>Sunday:</strong> Closed</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; <span id="year"></span> [Your Name], RMT. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
