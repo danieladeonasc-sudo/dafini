@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DN Massoterapia | Dafini Nascimento — Massoterapia, Reiki e Tarô Terapêutico</title>
+  <link rel="icon" type="image/png" href="logo-dn.png" />
   <style>
     :root {
       --bg: #f8f3ed;
@@ -57,15 +58,26 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      min-height: 68px;
+      min-height: 78px;
+      padding: 8px 0;
       gap: 16px;
       flex-wrap: wrap;
     }
 
     .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
       font-weight: 700;
       font-size: 1.15rem;
       color: var(--accent);
+    }
+
+    .brand-logo {
+      height: 54px;
+      width: auto;
+      border-radius: 6px;
+      object-fit: contain;
     }
 
     .nav-links {
@@ -252,9 +264,21 @@
       font-size: 0.9rem;
     }
 
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
     @media (max-width: 780px) {
       .hero-grid {
         grid-template-columns: 1fr;
+      }
+
+      .brand-logo {
+        height: 46px;
       }
     }
   </style>
@@ -262,7 +286,10 @@
 <body>
   <header>
     <div class="container nav">
-      <a class="brand" href="#">DN Massoterapia</a>
+      <a class="brand" href="#">
+        <img class="brand-logo" src="logo-dn.png" alt="Logo DN Massoterapia" />
+        <span>DN Massoterapia</span>
+      </a>
       <nav class="nav-links">
         <a href="#servicos">Serviços e Valores</a>
         <a href="#sobre">Sobre</a>
@@ -348,14 +375,3 @@
         <h2>Pausa, Presença e Acolhimento</h2>
         <p class="section-sub">Cuidado pensado para cada fase da sua rotina.</p>
         <div class="gallery-grid">
-          <div class="gallery-card">
-            <img src="foto-descanso.jpg" alt="50 minutos só para você — autocuidado e descanso" />
-            <div class="gallery-caption">
-              <strong>Um tempo só para você:</strong> desconecte das tarefas e permita que seu corpo descanse por inteiro.
-            </div>
-          </div>
-          <div class="gallery-card">
-            <img src="foto-reiki.jpg" alt="Reiki para idosos — cuidado não tem idade" />
-            <div class="gallery-caption">
-              <strong>Cuidado em todas as idades:</strong> acolhimento e Reiki também voltados ao bem-estar de pessoas idosas.
-            </div>
